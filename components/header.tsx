@@ -81,6 +81,12 @@ export function Footer() {
         <span>
           Data: <span style={{ color: "var(--muted)" }}>Open-Meteo · Frankfurter/ECB · CoinGecko · USGS</span>
         </span>
+        <span>
+          Dibuat oleh{" "}
+          <a href="https://audhyno.vercel.app" className="underline underline-offset-2" target="_blank" rel="noopener" style={{ color: "var(--muted)" }}>
+            Dude Audhyno Danarto
+          </a>
+        </span>
         <span>API publik tanpa key · auto-refresh per panel</span>
       </div>
     </footer>
